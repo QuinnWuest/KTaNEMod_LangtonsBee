@@ -442,16 +442,16 @@ public partial class LangtonsBeeScript : MonoBehaviour
                     yield return "sendtochaterror Invalid command “" + c + "”";
                     yield break;
             }
-            if (list.Count == 0)
-                yield break;
+        }
+        if (list.Count == 0)
+            yield break;
 
-            yield return null;
+        yield return null;
 
-            foreach (var p in list)
-            {
-                p.OnInteract();
-                yield return new WaitForSeconds(0.1f);
-            }
+        foreach (var p in list)
+        {
+            p.OnInteract();
+            yield return new WaitForSeconds(0.1f);
         }
     }
 
